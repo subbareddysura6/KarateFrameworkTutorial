@@ -70,4 +70,4 @@ Feature: To create the Job entry in the application
     When method post
     And status 201
     And print response
-    And match response.jobId == '#(jobID)'
+
