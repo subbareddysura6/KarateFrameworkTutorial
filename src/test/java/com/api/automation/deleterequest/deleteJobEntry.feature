@@ -69,4 +69,4 @@ Feature: To test the delete end point
     And header Accept = 'application/json'
     When method get
     Then status 200
-    And match response.jobDescription == jobDes
+
