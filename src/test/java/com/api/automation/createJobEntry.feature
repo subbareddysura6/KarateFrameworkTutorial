@@ -10,4 +10,4 @@ Feature: To create the Job entry in the test application
     And headers {Accept : 'application/json', Content-Type: 'application/json'}
     When method post
     And status 201
-    * def responseJobId = response.jobId
+
