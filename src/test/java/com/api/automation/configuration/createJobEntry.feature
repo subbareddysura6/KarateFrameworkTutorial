@@ -69,5 +69,5 @@ Feature: To create the Job entry in the application
     And headers {Accept : 'application/json', Content-Type: 'application/xml'}
     When method post
     And status 201
-    And print response
+    And git print response
 
